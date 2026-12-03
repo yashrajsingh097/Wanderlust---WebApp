@@ -1,12 +1,12 @@
-# 🏡 WanderLust | Full Stack Travel & Property Listing Platform
+#  WanderLust | Full Stack Travel & Property Listing Platform
 
-### ✈️ Discover Amazing Places & Experience Beautiful Stays
+###  Discover Amazing Places & Experience Beautiful Stays
 
 WanderLust is a full-stack web application inspired by Airbnb, where users can explore, create, and manage property listings around the world. It provides a seamless platform for discovering unique stays with an intuitive user interface and interactive maps.
 
 ---
 
-## 🌐 Project Overview
+##  Project Overview
 
 WanderLust is designed to make finding and listing accommodations simple and convenient. Users can explore different properties, view detailed information, check property locations on an interactive map, and manage their own listings.
 
@@ -83,7 +83,7 @@ WanderLust/
 └── .env
 ```
 
-## 🚀 Future Improvements
+##  Future Improvements
 
 -  Add properties to Wishlist
 -  Booking and reservation functionality
