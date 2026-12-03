@@ -94,6 +94,10 @@ app.use((err,req,res,next) =>{
     // res.status(status).send(message);
 })
 
+// app.get("/privacy", (req,res) => {
+//     res.render("listings/privacy.ejs");
+// });
+
 app.get("/", (req, res) => {
     res.redirect("/listings");
 });
