@@ -46,7 +46,7 @@ WanderLust is designed to make finding and listing accommodations simple and con
 - Passport.js 
 - Git & GitHub
 
-## 📸 Screenshots
+##  Screenshots
 
 ###  Home Page
 Explore beautiful properties from different locations.
@@ -57,7 +57,7 @@ View property images, descriptions, prices, and location details.
 ###  Interactive Map
 Discover the exact location of properties with an interactive map.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```text
 WanderLust/
